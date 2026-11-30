@@ -1,2 +1,2 @@
-# stuffer-ia
+# dofus-stuff-ia
 Dofus-Stuffer
